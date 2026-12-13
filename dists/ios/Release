@@ -3,7 +3,7 @@ Label: Cronocide's Repo
 Suite: stable
 Codename: ios
 Version: 1.0
-Date: Wed, 11 Nov 2026 23:20:53 UTC
+Date: Sun, 13 Dec 2026 18:06:08 UTC
 Architectures: iphoneos-arm iphoneos-arm64
 Components: main
 Description: Tools that I use and have made publicly available to you.
@@ -11,20 +11,20 @@ MD5Sum:
  e89cca89371d6ed4139de4130f2d9b59 1037 main/binary-iphoneos-arm/Packages
  8980f7d797020abe146cbed8d28ffdb4 544 main/binary-iphoneos-arm/Packages.gz
  d5e387c48e8e36b1cb9bf4e5536d38b2 192 main/binary-iphoneos-arm/Release
- 43db7e2afd2e1d029e75f204b6fe17a1 1057 main/binary-iphoneos-arm64/Packages
- 8ff5cc1f9646d984743f4f1ce8214b8f 539 main/binary-iphoneos-arm64/Packages.gz
+ 06ecbf458197f1644a91188a82891a58 976 main/binary-iphoneos-arm64/Packages
+ 74c13a1c5aacdec041d4671b9d8e1c4e 510 main/binary-iphoneos-arm64/Packages.gz
  f068e4a1d04ab5b64116cbce7461f786 194 main/binary-iphoneos-arm64/Release
 SHA1:
  748a5ce0a5ccd7757a8c68978234473261d6aca9 1037 main/binary-iphoneos-arm/Packages
  8d45da0f2c44770d947a3f4556bcde7027674241 544 main/binary-iphoneos-arm/Packages.gz
  9969d4338bcfcb6acdc5dca4181ec11e2c26e67a 192 main/binary-iphoneos-arm/Release
- 56674d3fb811a34fbedd48df2e9c752bcc69d3af 1057 main/binary-iphoneos-arm64/Packages
- f2908b736793a2d3601ca6abed73aada9502496f 539 main/binary-iphoneos-arm64/Packages.gz
+ dada612aa70366e79cc8b4eba90bfdf3faa0115e 976 main/binary-iphoneos-arm64/Packages
+ ae18e9927570c4bce78c571d5b2f94f8778e4247 510 main/binary-iphoneos-arm64/Packages.gz
  42729cc8ec8e16ac96311597359ac72ea872bc18 194 main/binary-iphoneos-arm64/Release
 SHA256:
  1755656ce48652c6391184d89d62c355591b9c3be6d2b12ac3cdf16637d85663 1037 main/binary-iphoneos-arm/Packages
  e9dff38ef4a875ed0813eb086905ec1531e119e3648fa959e654892eed1c0c49 544 main/binary-iphoneos-arm/Packages.gz
  905de8db90e2a93ad9981b1ee3a19f13dcd42cdb8155d5a8d5b80c68c3fd1e21 192 main/binary-iphoneos-arm/Release
- 57034a798f9f2c410fed12026f5d76dfe15c13ceb04b5520f2946294914c6f38 1057 main/binary-iphoneos-arm64/Packages
- 2536067741a37b6862675b860163af9db0351dd3fbc5528a5be84f31230241bb 539 main/binary-iphoneos-arm64/Packages.gz
+ 4e47b8e844b8ad66586dd60003320efe8a0a36e6fd05278240ce1b2761cbd1bd 976 main/binary-iphoneos-arm64/Packages
+ dfc47558b377f39d4661557b8bb9bb4bb79be7a4516fd85044f277e1f10cb094 510 main/binary-iphoneos-arm64/Packages.gz
  645be139f4e025f5e729ec7e6bc569fc8dcaa5cebf12652842a09e26fcc3730b 194 main/binary-iphoneos-arm64/Release

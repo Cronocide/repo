@@ -1,0 +1,126 @@
+{
+  "class": "DepictionTabView",
+  "minVersion": "0.1",
+  "headerImage": "https://cronocide.com/repo/depictions/com.cronocide.betterdictation/header.png",
+  "tintColor": "#0A84FF",
+  "tabs": [
+    {
+      "class": "DepictionStackView",
+      "tabname": "Details",
+      "views": [
+        {
+          "class": "DepictionScreenshotsView",
+          "itemCornerRadius": 8,
+          "itemSize": "{160, 346}",
+          "screenshots": [
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://cronocide.com/repo/depictions/com.cronocide.betterdictation/screenshots/1.png"
+            },
+            {
+              "accessibilityText": "Screenshot",
+              "url": "https://cronocide.com/repo/depictions/com.cronocide.betterdictation/screenshots/2.png"
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "Better Dictation replaces the keyboard's dictation key with speech recognition that runs **on-device**. Your audio never leaves the phone.\n\n- Tap the mic key to start, tap again to stop. Text goes in at each pause while you keep talking, and when you stop, the whole dictation is checked again: words that changed are underlined, and tapping one offers what was there before.\n- Pick the model that fits your phone, from a 75 MB English model to 1.5 GB, including multilingual models that write their own punctuation and show your words live as you speak. Models download from Settings and switching takes effect immediately.\n\nMade by AI with [Cronocide](https://cronocide.com).",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionHeaderView",
+          "title": "Information"
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Version",
+          "text": "1.1.0"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Updated",
+          "text": "December 13, 2026"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Compatibility",
+          "text": "iOS 16, rootless"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Size",
+          "text": "2.7 MB"
+        },
+        {
+          "class": "DepictionTableTextView",
+          "title": "Developer",
+          "text": "Cronocide"
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "Changelog",
+      "views": [
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "1.1.0",
+              "fontWeight": "bold",
+              "fontSize": 16
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "December 13, 2026",
+              "fontWeight": "semibold",
+              "fontSize": 16,
+              "textColor": "#8E8E93",
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- Renamed to \"Better Dictation\" since more than just Whisper models are available. If you \n  have Whisper Dictation installed you'll want to uninstall it first (Settings and downloaded \n  models don't carry over).\n- New Parakeet models: they write their own punctuation and recognize 25 European languages.\n- Live text: with a Parakeet model, your words appear as you speak, then the punctuated text\n  replaces them at each pause.\n- Text goes in at every pause while you keep talking. When you stop, the whole dictation is\n  transcribed again; words that changed are underlined in blue, and tapping one offers the\n  earlier version.\n- Where cleanup changed what the model heard, the original is offered as an alternative too.\n  Spoken punctuation is now always on.\n- Now works in web pages and other canvases.\n- The key lights up and clicks only once recording has really started. With headphones you hear\n  the same start and stop tones as Apple's dictation, and Bluetooth headsets record from their\n  own microphone.\n- Faster on A15 and newer, while still running on every iOS 16 iPhone.\n- A new testing area to try dictation without leaving Settings.\n- Fixed: invisible characters left in the text of some apps (such as SwiftUI apps) where\n  dictation's spinner hadn't been cleaned up.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionLayerView",
+          "views": [
+            {
+              "class": "DepictionLabelView",
+              "text": "1.0.0",
+              "fontWeight": "bold",
+              "fontSize": 16
+            },
+            {
+              "class": "DepictionLabelView",
+              "text": "November 10, 2026",
+              "fontWeight": "semibold",
+              "fontSize": 16,
+              "textColor": "#8E8E93",
+              "alignment": 2
+            }
+          ]
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- First release.\n- Transcribes the keyboard's dictation key on-device with whisper.cpp; no audio leaves the phone.\n- Records through a small microphone service, so dictation works in apps without their own\n  microphone permission.\n- Choose and download the Whisper model (Tiny, Base, Small or Medium) in Settings.\n- Optional spoken punctuation (\"comma\", \"period\", \"question mark\", …).\n- Per-app enable list.",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        }
+      ]
+    }
+  ]
+}
